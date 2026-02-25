@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>F1 Tracker Pro | 2026-2028</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo" onclick="showHome()">F1 
+        <span>TRACKER</span></div>
+        <div id="current-date-display"></div>
+    </nav>
+
+    <main id="main-content">
+        <!-- Home: Kalender -->
+        <section id="home-view">
+            <header class="hero">
+                <h1>Aankomende Races 2026</h1>
+                <p>Live tracker voor het nieuwe tijdperk van F1.</p>
+            </header>
+            <div id="races-grid" class="grid"></div>
+        </section>
+
+        <!-- Race Details -->
+        <section id="race-detail-view" class="hidden">
+            <button class="btn-back" onclick="showHome()"><i class="fas fa-arrow-left"></i> Terug</button>
+            <div id="race-info-content"></div>
+            <h3>Geregistreerde Coureurs voor deze GP</h3>
+            <div id="race-drivers-list" class="driver-grid"></div>
+        </section>
+
+        <!-- Coureur Profiel -->
+        <section id="driver-profile-view" class="hidden">
+            <button class="btn-back" id="back-to-race-btn"><i class="fas fa-arrow-left"></i> Terug naar Race</button>
+            <div id="driver-profile-content"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
